@@ -2,9 +2,9 @@
 [Placing Objects Tutorial](https://youtu.be/lYDfV-GaKQA?si=fv6GveTk6SV7WJTp)
 
 **Objective**: By the end of this lab, students should be able to create a new 3D project in Unity and set it up to build an for augmented reality application.
+
 **End product**: An AR app that detects planes and places 3D object on them.
 
-### Method 
 #### Creating a new Project 
 For more information, check out googles guide [here](https://developers.google.com/ar/develop/unity-arf/getting-started-ar-foundation#android_2)
 1. Start up Unity Hub. Before making a new project, we need to first ensure the iOS/android module is installed.
