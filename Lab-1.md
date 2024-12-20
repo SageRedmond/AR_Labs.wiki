@@ -1,4 +1,5 @@
 [Basic Plane Detection Tutiorial](https://www.youtube.com/watch?v=mDLmqhhY-6g&t=154s)
+
 [Placing Objects Tutorial](https://youtu.be/lYDfV-GaKQA?si=fv6GveTk6SV7WJTp)
 
 **Objective**: By the end of this lab, students should be able to create a new 3D project in Unity and set it up to build an for augmented reality application.
