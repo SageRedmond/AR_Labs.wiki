@@ -50,7 +50,8 @@ For more information, check out googles guide [here](https://developers.google.c
 2. Right click and add an **ARSession** and an **XR origin** to the scene hierarchy ![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Screenshot%202024-12-16%20at%2014.49.43.png)
 3. Right click again and add a 3D Object > Cube to the scene 
 4. Click the cube, then click on the blue arrow and drag it out a little bit
-5. While the cube is still selected, go to the Inspector on the right of the editor. Under 'Transform' set the x, y and z scale of the cube to be 0.3. Your scene should look like this![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Screenshot%202024-12-16%20at%2015.00.52.png)
+5. While the cube is still selected, go to the Inspector on the right of the editor. Under 'Transform' set the x, y and z scale of the cube to be 0.3. Your scene should look like this
+![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Screenshot%202024-12-16%20at%2015.00.52%2011.35.49.png)
 6. Save the scene, then go to File > Build Settings
 7. Click "Add Open Scene" 
 8. Plug in your smartphone and click "Build and Run"
