@@ -19,6 +19,8 @@ For more information, check out googles guide [here](https://developers.google.c
 3. Select **"3D (Built-In Render Pipeline)"** as your template. Give it a name and deselect "Connect to Unity cloud" at the bottom. Then create the project.
 4. When the editor has opened, go to File > Build settings
 5. In the 'platform' section, select Android or iOS, then click "Switch Platform"![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Screenshot%202024-12-16%20at%2014.08.09.png)
+	- For android devices I recommend checking the box next to "Development Build"
+	- Otherwise, you will need to create a "key" for your android app
 6. Open Window > Package manager
 7. Switch from "Packages: In Project" to "Packages: Unity Registry".
 8. Under Features, select the AR bundle, then click "Install"![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Screenshot%202024-12-16%20at%2014.13.47.png)
