@@ -9,13 +9,19 @@
 1. In the projects tab, there should be a folder called "Scenes". Right click inside it, then go Create \> Scene. Name it whatever you want
 2. Delete the Main Camera, then create a new **ARSession** and **XR origin** object just like in the previous lab
 3. Click on the XR Origin object to open it in the inspector
-4. Click "**Add Component**", then select the "AR Tracked Image Manager" ![[Pasted image 20250107153731.png]]
+4. Click "**Add Component**", then select the "AR Tracked Image Manager".
+
+![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Pasted%20image%2020250107153731.png)
+
 5. In the assets folder, create a new folder called "Images"
 6. Inside the Images folder, Right-click > Create > XR > "Reference Image Library"
 7. Download the image of Earth from [this Wikipedia article](https://en.wikipedia.org/wiki/Earth). Drag the image into the Images Folder
-8. Click the Reference Library, then click "**Add Images**" in the inspector, then drag the image of earth into the available slot![[Pasted image 20250107154841.png]]![[Pasted image 20250107154858.png]]
+8. Click the Reference Library, then click "**Add Images**" in the inspector, then drag the image of earth into the available slot
+![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Pasted%20image%2020250107154841.png)
+![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Pasted%20image%2020250107154858.png)
 9. Check the "**Specify Size**" box, then put **0.3** for the physical size. Also rename the image to "**EarthImage**"
-10. Go back to the XR Origin object, then drag the "Reference Library" object into the "**Serialized Library**" slot under **AR Tracked Image Manager** ![[Pasted image 20250107155335.png]]
+10. Go back to the XR Origin object, then drag the "Reference Library" object into the "**Serialized Library**" slot under **AR Tracked Image Manager** 
+![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Pasted%20image%2020250107155335.png)
 11. Create a new C# script called "ImageRecognition". Paste the following code in:
 ```C#
 using System.Collections;
