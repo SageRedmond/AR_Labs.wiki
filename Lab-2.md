@@ -24,7 +24,9 @@
 
 9. Check the "**Specify Size**" box, then put **0.3** for the physical size. Also rename the image to "**EarthImage**"
 10. Go back to the XR Origin object, then drag the "Reference Library" object into the "**Serialized Library**" slot under **AR Tracked Image Manager** 
+
 ![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Pasted%20image%2020250107155335.png)
+
 11. Create a new C# script called "ImageRecognition". Paste the following code in:
 ```C#
 using System.Collections;
