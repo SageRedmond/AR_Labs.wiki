@@ -17,8 +17,11 @@
 6. Inside the Images folder, Right-click > Create > XR > "Reference Image Library"
 7. Download the image of Earth from [this Wikipedia article](https://en.wikipedia.org/wiki/Earth). Drag the image into the Images Folder
 8. Click the Reference Library, then click "**Add Images**" in the inspector, then drag the image of earth into the available slot
+
 ![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Pasted%20image%2020250107154841.png)
+
 ![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Pasted%20image%2020250107154858.png)
+
 9. Check the "**Specify Size**" box, then put **0.3** for the physical size. Also rename the image to "**EarthImage**"
 10. Go back to the XR Origin object, then drag the "Reference Library" object into the "**Serialized Library**" slot under **AR Tracked Image Manager** 
 ![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Pasted%20image%2020250107155335.png)
