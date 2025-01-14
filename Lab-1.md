@@ -6,7 +6,7 @@
 
 **End product**: An AR app that detects planes and places 3D object on them.
 
-#### Creating a new Project 
+## Creating a new Project 
 For more information, check out googles guide [here](https://developers.google.com/ar/develop/unity-arf/getting-started-ar-foundation#android_2)
 1. Start up Unity Hub. Before making a new project, we need to first ensure the iOS/android module is installed.
 	- Navigate to the **Installs** tab on the left.  
@@ -47,7 +47,7 @@ For more information, check out googles guide [here](https://developers.google.c
 	- For Android
 		- Select the Android tab and check "Google ARCore" under Plug-in providers
 6. Close the Project Settings window.
-#### Setting the scene
+## Setting the scene
 1. In the Hierarchy window on the left of the editor, delete the main camera object.
 2. Right click and add an **ARSession** and an **XR origin** to the scene hierarchy ![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Screenshot%202024-12-16%20at%2014.49.43.png)
 3. Right click again and add a 3D Object > Cube to the scene 
@@ -59,7 +59,7 @@ For more information, check out googles guide [here](https://developers.google.c
 8. Plug in your smartphone and click "Build and Run"
 	- In the window that opens, create a new folder called "Build", then choose it as the target folder
 	- Whenever you rebuild to iOS, you'll have the option to either "Append" or "Replace" the folders contents. Choose append if you want the build to go quickly. Choose replace if you want to cleanly rebuild the project from scratch
-##### (iOS only) The xcode project
+### (iOS only) The xcode project
 The first time you build a project to iOS, the xcode build will inevitably fail. 
 1. Select the red x in the top right corner of the xcode editor. Then click the issue from the panel on the left. (Should say "Unity-iPhone" requires a provisioning profile. Select a provisioning profile in the Signing & Capabilities editor.")
 2. Check "Automatically manage signing"![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Screenshot%202024-12-18%20at%2013.49.06.png)
@@ -76,7 +76,7 @@ The first time you build a project to iOS, the xcode build will inevitably fail.
 6. Drag and drop the AR default plane prefab from the prefabs folder to the the "Plane Prefab" slot in the AR Plane Manager.![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Screenshot%202024-12-18%20at%2010.31.04.png)
 	- If you build that app now, the app will overlay planes it detects with the prefab.
 
-#### Placing an object
+## Placing an object
 1. Click the XR Origin object again in the hierarchy, then click "Add component" in the inspector window in the right.
 	- Search for "AR Raycast Manager"
 2. Create a folder called "Scripts" in the project window. 
@@ -160,7 +160,7 @@ public class ObjectSpin : MonoBehaviour
 8. Save your scene and build the project
 9. Touch on a plane to place the cube
 
-#### Extra - plane filtering and rotating objects to face the camera
+## Extra - plane filtering and rotating objects to face the camera
 1. Create a new AR object prefab 
 	- I made another Cube and called it "ArPlanePrefab"
 2. Open the PlaceObject script again
