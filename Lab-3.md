@@ -43,7 +43,7 @@ If you where to manually take the photos, for example using a DSLR camera, then 
 	- Take from low angles, medium angles, and high angles.
 	- Try to capture every little piece of the object
 	- Don't move the object. Some photogrammetry apps use SLAM to help with the reconstruction later. You want to make sure the object is still correctly orientated in relation to the SLAM map.
-	- When changing height or angles, take photos as you move (to allow the computer to understand where the pictures are in relation to each other) ![[lab3_1.png]]
+	- When changing height or angles, take photos as you move (to allow the computer to understand where the pictures are in relation to each other) ![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/lab3_1.png)
 	- Try to not go over the same area twice
 	- Try to not have motion blur in any of the photo's
 ## Method
@@ -53,7 +53,7 @@ If you where to manually take the photos, for example using a DSLR camera, then 
 	- [iOS Link](https://apps.apple.com/ie/app/scaniverse-3d-scanner/id1541433223)
 2. Swipe through the app intro (or read it if you like). Skip signing in for now.
 3. Select the plus button, then choose **mesh**. Make sure to read through the instructions.
-4. Choose an object, then follow the photoscanning guidelines to capture it.![[lab3_2.png]]I chose my crocodile teddy, Crocerdile
+4. Choose an object, then follow the photoscanning guidelines to capture it. ![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/lab3_2.png) I chose my crocodile teddy, Crocerdile
 5. From the library, export the object by clicking **Share > Export Model**
 	- Select **FBX**
 	- I'd save it **locally** rather than uploading to the cloud. The file will be big initially.
@@ -64,41 +64,42 @@ If you where to manually take the photos, for example using a DSLR camera, then 
 Sometimes the generated model will include parts of the background or will have geometry coming of of it in weird places. Is going to be used to clean up the model. 
 I'd recommend watching [this video by Peter France](https://youtu.be/6VjA9EfkFSc?si=LBDDcZU4DJlj972O) and skipping to [2:10](https://youtu.be/6VjA9EfkFSc?si=JDqQisUeFk_oFKS0&t=130), because you will be able to see the keystrokes and selections he makes.
 His video in summery:
-1. Import the fbx or obj file into blender.
-2. Immediately add a "Decimate Modifier". Turn off "Display"(The icon of a screen), then set the ratio to 0.2 (Keep 20% of the vertices)
-3. Switch to edit mode. Make sure you are in vertex mode, then click 'k' for the knife tool.
+1. Import the fbx or obj file into blender by clicking **File > Import > fbx/obj**.
+2. Immediately add a "**Decimate Modifier**". Turn off "**Display**"(The icon of a screen), then set the ratio to **0.2** (Keep 20% of the vertices)
+3. Switch to **edit mode**. Make sure you are in **vertex selection mode**, then click '**k**' for the **knife tool**.
 4. Cut around the base of the object, then click enter
 	- Esc to cancel, right click to end the current cut
-5. Go to the Vertex data window and add a "Vertex Group". Call it "Edge"
-6. Click the select button, then press H to hide the edge
-7. Switch to face selection mode. 
+5. Go to the **Vertex data window** and add a "**Vertex Group**". Call it "Edge**"**
+6. Click the select button, then press **H** to hide the edge
+7. Switch to **face selection mode**. 
 8. Click a face on the object, then click **ctrl+L** to select every face attached to it.
 	- If the ground around the object also gets selected, it means there are still faces connecting them. Go around the object deleting them (x key).
-9. Go back into vertex mode, select the vertex group and click "alt+h" ("option+ h" on mac).  This unhides the edge
-10. Press ctrl (option) + i to invert your selection (select everything not connected to the object)
-11. Press x to delete
+9. Go back into **vertex mode**, select the **edge vertex group** and click **"alt+h" ("option+ h" on mac)**.  This unhides the edge.
+10. Press **ctrl (option) + i** to invert your selection (select everything not connected to the object)
+11. Press **x** to delete
 12. You should be left with the object on its own
 As an additional step, I would do the following:
 - Select viewport overlays, then turn on **statistics**. 
 - This will show you how many faces the object has
 - Add another decimate modifier to the model, then play with the ration until the number of faces is less than 10,000.
 - This is to further reduce the size of the model, making it better for AR applications ([source](https://3d-ace.com/blog/polygon-count-in-3d-modeling-for-game-assets/))
-After clean up, my model looks like this:![[lab3_3.png]]
+After clean up, my model looks like this:![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/lab3_3.png)
 ### Exporting from Blender:
 1. Go to **Object mode**, then make sure the **model is selected**
 2. Click **File > Export > FBX**
 3. Set Patch Mode to "**Copy**", then click the **button beside it** that reads "Embed textures" when hovering over it
 4. Set the rest of the options like so:
-![[lab3_4.png]]
+
+![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/lab3_4.png)
 
 ### Import the model into unity with it's textures:
 1. Create a new Unity project or reuse the project from Lab 1.
 	- If you made a new project, set it up **for placing objects in AR**. This time, instead of using a cube, we are going to use our new 3D model.
-2. Import the Model into Unity by dragging and dropping it from the finder/file explorer into the Assets tab.
-3. Click on the model, then click the buttons "Extract Textures..." and "Extract Materials..." in the inspector.
+2. Import the Model into Unity by dragging and dropping it from the finder/file explorer into the **Assets tab**.
+3. Click on the model, then click the buttons **"Extract Textures..."** and **"Extract Materials..."** in the inspector.
 4. You may now add the model to the scene with it's textures in place. 
 5. Create an empty object called ModelPrefab. Attach your model under it.
 6. Drag the object from the hierarchy into the assets folder to create a prefab, then delete the original.
 7. Click on the XR origin, then replace the cube prefab with the new **ModelPrefab**.
 8. Build and run the app
-By clicking on the detected planes, you will place your 3d model. Notice how the scale of the object has been preserved!![[lab3_5.png]]
+By clicking on the detected planes, you will place your 3d model. Notice how the scale of the object has been preserved!![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/lab3_5.png)
