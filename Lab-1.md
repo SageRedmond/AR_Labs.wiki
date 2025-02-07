@@ -10,7 +10,7 @@
 For more information, check out googles guide [here](https://developers.google.com/ar/develop/unity-arf/getting-started-ar-foundation#android_2)
 1. Start up Unity Hub. Before making a new project, we need to first ensure the iOS/android module is installed.
 	- Navigate to the **Installs** tab on the left.  
-	- Check under the latest version of the editor for the word iOS. If you see it, skip to step 2. otherwise, continue reading.
+	- Check under the latest version of the editor for the word iOS/android. If you see it, skip to step 2. otherwise, continue reading.
 	- Click the gear icon next to the editor version.![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Screenshot%202024-12-16%20at%2013.42.19.png)
 	- Click "Add modules"
 		- If you are building to an iOS device, check "**iOS Build Support**" (Approx. 800 MB)(Install Time Approx 1 minute)
