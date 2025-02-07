@@ -74,7 +74,7 @@ The first time you build a project to iOS, the xcode build will inevitably fail.
 5. Click the XR Origin object in the hierarchy, then click "Add component" in the inspector window in the right.
 	- Search for "AR Plan Manager"
 6. Drag and drop the AR default plane prefab from the prefabs folder to the the "Plane Prefab" slot in the AR Plane Manager.![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Screenshot%202024-12-18%20at%2010.31.04.png)
-	- If you build that app now, the app will overlay planes it detects with the prefab.
+	- If you build and run that app now, the app will overlay planes it detects with the prefab.
 
 ## Placing an object
 1. Click the XR Origin object again in the hierarchy, then click "Add component" in the inspector window in the right.
