@@ -7,6 +7,8 @@ Welcome to the AR_Labs wiki!
 * [Lab 2 Tutorial - Image tracking and anchoring + Using the unity asset store](https://github.com/SageRedmond/AR_Labs/wiki/Lab-2)
 * [Lab 3 Tutorial - Photogrammetry and Importing Models](https://github.com/SageRedmond/AR_Labs/wiki/Lab-3)
 * [Lab 4 Tutorial - Persistent AR and digital twins](https://github.com/SageRedmond/AR_Labs/wiki/Lab-4)
+* [Lab 5 Tutorial - Face Tracking and applying face filters]() WIP
+* [Lab 6 Tutorial - Body Tracking in AR + Yolo 3D]() WIP
 
 ## Common Issues and FAQ
 Coming soon...
