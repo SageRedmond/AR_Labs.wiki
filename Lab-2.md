@@ -2,6 +2,7 @@
 **End product**: An app that tracks images and places AR objects on them
 
 [Earth Asset](https://assetstore.unity.com/packages/3d/environments/landscapes/stylized-earth-94673)
+
 [Image Tracking Unity Docs](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@6.1/manual/features/image-tracking.html)
 
 ## Part 1. Tracking a single Image
