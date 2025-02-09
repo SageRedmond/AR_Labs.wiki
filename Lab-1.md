@@ -1,6 +1,6 @@
-[Basic Plane Detection Tutiorial](https://www.youtube.com/watch?v=mDLmqhhY-6g&t=154s)
+[Basic Plane Detection YouTube Tutiorial](https://www.youtube.com/watch?v=mDLmqhhY-6g&t=154s)
 
-[Placing Objects Tutorial](https://youtu.be/lYDfV-GaKQA?si=fv6GveTk6SV7WJTp)
+[Placing Objects YouTube Tutorial](https://youtu.be/lYDfV-GaKQA?si=fv6GveTk6SV7WJTp)
 
 **Objective**: By the end of this lab, students should be able to create a new 3D project in Unity and set it up to build an augmented reality application.
 
@@ -23,7 +23,11 @@ For more information, check out googles guide [here](https://developers.google.c
 	- Otherwise, you will need to create a "key" for your android app
 6. Open Window > Package manager
 7. Switch from "Packages: In Project" to "Packages: Unity Registry".
-8. Under Features, select the AR bundle, then click "Install"![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Screenshot%202024-12-16%20at%2014.13.47.png)
+8. Type "AR" into the search bar
+	- **Important**: **Avoid the AR Bundle**. It includes a package for supporting the Magic leap, which overrides and breaks some of the other AR packages and scripts. 
+	- If you are using Android, select the "**Google ARCore**" package
+	- If you are using iOS, select the "**ARKit**" package.
+	- Both these packages will install "**ARFoundation**" as a dependency, the main library Unity uses to create cross platform AR apps.
 9. Restart the editor. 
 	- If you see this warning, select "Yes"
 
