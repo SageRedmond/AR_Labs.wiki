@@ -70,7 +70,7 @@ The first time you build a project to iOS, the xcode build will inevitably fail.
 3. Select yourself as the team
 4. Press the play button or cmd+R to rebuild and run. Then wait
 
-#### Plane Detection
+## Plane Detection
 1. Delete the cube from the hierarchy.
 2. In the project window right-click assets and create a folder called "Prefabs".
 3. In the hierarchy, right click, go to XR and create an "AR Default Plane"
