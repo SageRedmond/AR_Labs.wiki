@@ -5,6 +5,8 @@
 
 [Image Tracking Unity Docs](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@6.1/manual/features/image-tracking.html)
 
+Don't forget to click the play button on any gifs you see in these instructions.
+
 ## Part 1. Tracking a single Image
 - Start by creating a new scene in the same unity project as the last lab (instructions below), or by creating a new project from scratch (the first steps from the last lab).
 1. In the projects tab, there should be a folder called "Scenes". Right click inside it, then go Create \> Scene. Name it whatever you want
@@ -78,7 +80,7 @@ public class ImageRecognition : MonoBehaviour
 	    - Set the **X, Y, and Z** Scale to **0.1** (Makes the model smaller)
 		- In the **LowPolyEarth** folder there is a script called "**EarthSpinScript**". Drag this to the inspector to attach it to the earth object.
 	- Drag the **ImagePrefab** object into the **Prefabs folder** (create it in assets if you don't have one), then delete the original from the scene
-14. Open up XR origin in the inspector, then drag the **ImagePrefab** into the **tracked image prefab** slot of the "**AR Tracked Image Manager**"![[Screen Recording 2025-01-09 at 13.39.12.gif]]
+14. Open up XR origin in the inspector, then drag the **ImagePrefab** into the **tracked image prefab** slot of the "**AR Tracked Image Manager**"![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Lab2_Gifs/Screen%20Recording%202025-01-09%20at%2013.39.12.gif)
 15. Go to build settings. If you are using the same project from lab 1, make sure to remove the lab 1 scene from the list, then click "add open scene".
 16. Build the app to your device
 17. Open up [the earth image](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/1024px-The_Earth_seen_from_Apollo_17.jpg) on your screen, then point the app camera at it
@@ -176,7 +178,7 @@ public class MultiImageTracking : MonoBehaviour
 
 ```
 4. Save the script, then go back to the Unity editor and attach the script to XR Origin
-5. Expand **Placeable Prefabs**. Click the plus button, then drag the **EarthImage** prefab into the slot.![[Screen Recording 2025-01-10 at 14.35.15.gif]]
+5. Expand **Placeable Prefabs**. Click the plus button, then drag the **EarthImage** prefab into the slot.![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Lab2_Gifs/Screen%20Recording%202025-01-10%20at%2014.35.15.gif)
 6. Save the scene and build the project. The app should behave just like before, spawning an earth object above the image.
 7. Go to [this link](https://assetstore.unity.com/packages/3d/characters/animals/animals-free-low-poly-asset-pack-by-ithappy-260727) and import the asset like before.
 8. Open **ithhappy > Animals_FREE > Render_Pipeline_Converter**, then double click on "**URP_to_Built_In_source**". Click **import** on the window that pops up (this fixes the textures).
@@ -186,7 +188,7 @@ public class MultiImageTracking : MonoBehaviour
 	- Rotation -> X:0, Y: 90, Z:90
 	- Scale -> X:0.1, Y: 0.1, Z:0.1
 11. Open **ithhappy > Animals_FREE > Animations > Other_Animations**. Click on **Tiger_001_run**, then check the box next to "**Loop Time**".
-12. Click on **Tiger_001**, then drag the **Tiger_001_run** animation into it's inspector. This will attach an **Animator** component to the tiger![[Screen Recording 2025-01-10 at 16.19.54.gif]]
+12. Click on **Tiger_001**, then drag the **Tiger_001_run** animation into it's inspector. This will attach an **Animator** component to the tiger![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Lab2_Gifs/Screen%20Recording%202025-01-10%20at%2016.19.54.gif)
 13. Drag the **TigerPrefab** object into the **Prefab folder** and then delete the original from the hierarchy.
 14. Add the TigerPrefab to the placeable prefabs of the **Multi Image Tracking Script**, like we did with the EarthImage prefab.
 15. Save the image from [this link](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/P.t.altaica_Tomak_Male.jpg/1280px-P.t.altaica_Tomak_Male.jpg) to the desktop then drag it into the projects **Images** folder .
