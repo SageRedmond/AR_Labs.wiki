@@ -51,6 +51,12 @@ For more information, check out googles guide [here](https://developers.google.c
 	- For Android
 		- Select the Android tab and check "Google ARCore" under Plug-in providers
 6. Close the Project Settings window.
+
+### Unity Editor Layout
+Below is an image of the layout of the unity editor. I'll be using the terms shown throughout the lab instructions
+
+![The unity inspectro, showing the names of various windows](https://unity-connect-prd.storage.googleapis.com/20220606/learn/images/7fabb375-5282-4852-9ecf-d8acc254052b_EditorExplore.png)
+
 ## Setting the scene
 1. In the Hierarchy window on the left of the editor, delete the main camera object.
 2. Right click and add an **ARSession** and an **XR origin** to the scene hierarchy ![](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Screenshot%202024-12-16%20at%2014.49.43.png)
