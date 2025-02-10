@@ -1,5 +1,5 @@
 ## Unity
-In these labs, we will be using the **Unity editor 2023.20.2.** The reason we are not using the latest version, Unity 6, is because I've never used it and therefore I can't predict what the issues will be.  
+In these labs, we will be using the **Unity editor 2023.2.20.** The reason we are not using the latest version, Unity 6, is because I've never used it and therefore I can't predict what the issues will be.  
 
 ### Installing the Unity Hub
 Follow the instructions [here](https://docs.unity3d.com/hub/manual/InstallHub.html) to install Unity Hub. For Linux users, make sure to restart your computer after instillation. 
