@@ -4,8 +4,8 @@
 **End product**: A modified version of the lab 1 app that will place the scanned object onto.
 
 For this lab, you will need:
-- An android or iOS phone/tablet
-- Blender 4.0 or better
+- An android or iOS phone/tablet with the **Scaniverse** app installed
+- Blender 4.0 or better on your computer
 
 ## Introduction
 3D Scanning is a useful skill to have in your toolbox as an XR developer. It can be used to create highly detailed assets that would normally be time-consuming to produce in 3D sculpting software. There are a couple ways it can be done:
@@ -64,7 +64,8 @@ If you where to manually take the photos, for example using a DSLR camera, then 
 	- Otherwise, you can use [snapdrop](https://snapdrop.net/), an open-source airdrop alternative.
 ### Cleaning up in Blender
 Sometimes the generated model will include parts of the background or will have geometry coming of of it in weird places. Is going to be used to clean up the model. 
-If Blender is not already on your computer, you can find download instructions her: https://www.blender.org/download/
+If Blender is not already on your computer, you can find download instructions her: https://www.blender.org/download/.
+
 I'd recommend watching [this video by Peter France](https://youtu.be/6VjA9EfkFSc?si=LBDDcZU4DJlj972O) and skipping to [2:10](https://youtu.be/6VjA9EfkFSc?si=JDqQisUeFk_oFKS0&t=130), because you will be able to see the keystrokes and selections he makes.
 His video in summery:
 1. Import the fbx or obj file into blender by clicking **File > Import > fbx/obj**.
