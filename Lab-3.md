@@ -1,4 +1,4 @@
-**Before Starting**: Sage wants to talk to the class before the lab starts as there is a practical component that will need demonstration.
+**Before Starting**: Sage wants to talk to the class before the lab starts as there is a practical component that will need demonstration. They would appreciate if you would hold off on starting any work; You can of course still read ahead.
 
 **Objective**: By the end of this lab, students will have scanned a real world object and brought it into the real world. They will also learn how to clean up the models in blender and to optimize them for use in AR applications.
 **End product**: A modified version of the lab 1 app that will place the scanned object onto.
