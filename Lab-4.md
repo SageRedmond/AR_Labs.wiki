@@ -97,7 +97,8 @@ If you use photogrammetry like in the last lab, we can create a 3D model of the 
 	- This means that the model won't be included in the build of our app. It's a better reference for placing AR objects.
 9. Create a folder called "_materials_". Inside this folder, **Right click > Create > Material**. Name it "**OcclusionSurface**"
 10. Click on this material, then in the inspector, change the shader dropdown (under the materials name), to VR/SpatialMapping/Occlusion
-    ![Screenshot 2025-02-21 at 13.11.13](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Lab%204%20Images/Screenshot%202025-02-21%20at%2013.11.13.png)
+
+![Screenshot 2025-02-21 at 13.11.13](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Lab%204%20Images/Screenshot%202025-02-21%20at%2013.11.13.png)
 11. Now click on the **RoboticsLab-Occlusion** object, then drag the new material into the inspector to apply it to the object. 
 	- Alternatively, you can hide the **RoboticsLab-Editor** briefly by clicking the eye icon beside it in the **Hierarchy**, then drag the **OcclusionSurface** material onto the **RoboticsLab-Occlusion** object. Both ways work.
 12. Hide the **RoboticsLab-Editor** object as it says above. You should see that **RoboticsLab-Occlusion** object has gone grey.
