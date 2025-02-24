@@ -33,7 +33,7 @@ Once this lab is done, I highly recommend going through the developer docs and t
 	- Restart the editor
 	- Change player settings like in the [lab 1 instructions].
 	- Enable **ARCore** or **ARKit** support in **XR Plug-in Management** (in the project settings tab)
-2. You need to make sure the **_Visual Scripting_** package is upgraded to at least 1.9.5. You can check this by going into the _Package Manager_, selecting _Packages: In Project_, then scrolling down until you see _Visual Scripting_. Click _Version History_ and click **update**
+2. If you are using Unity 2022 or below, you will need to make sure the **_Visual Scripting_** package is upgraded to at least 1.9.5. You can check this by going into the _Package Manager_, selecting _Packages: In Project_, then scrolling down until you see _Visual Scripting_. Click _Version History_ and click **update**
 
 ![Screenshot 2025-01-27 at 15.51.12](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Lab%204%20Images/Screenshot%202025-01-27%20at%2015.51.12.png)
 3. Still in the package manager, click the **+** button and select _"Add package from Git URL"_
