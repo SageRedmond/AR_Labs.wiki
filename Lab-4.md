@@ -53,7 +53,7 @@ Once this lab is done, I highly recommend going through the developer docs and t
 8. Back in Unity, create a folder called "MapFiles" within the assets folder . Drag in the "**116950-RoboticsLab-metadata.json**", the "**116950-RoboticsLab-sparse.ply**" and the "**116950-RoboticsLab.bytes**" files provided.
 9. Find the **XR Space** object in the Hierarchy. Attached to it there should be a **XR Map** object. Click on it.
    ![Screenshot 2025-02-20 at 17.03.27](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Lab%204%20Images/Screenshot%202025-02-20%20at%2017.03.27.png)
-10. In the Inspector, look for "**Local map File**". Drag and drop "**96011-UpstairsLab.bytes**" into slot beside "**Map File**.
+10. In the Inspector, look for "**Local map File**". Drag and drop "**116950-RoboticsLab.bytes**" into slot beside "**Map File**.
     ![Screenshot 2025-02-20 at 17.07.26](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Lab%204%20Images/Screenshot%202025-02-20%20at%2017.07.26.png)
 11. Go down to "**Add Visualisation**", select "**Load Local Sparse PLY**", and choose the "**116950-RoboticsLab-sparse.ply**" file. In the scene view window you should see a cloud of dots roughly in the shape of the Robotics lab. This is a point cloud, with all dots representing feature points the visual mapping algorithm detected. You can use this map as a reference for placing your objects.
 12. Select the "**116950-RoboticsLab-vis**" object under the **XR Space** object, then set the **Render Mode** of the point cloud to **"Editor And Runtime"**.
