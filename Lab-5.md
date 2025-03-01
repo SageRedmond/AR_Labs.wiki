@@ -18,7 +18,7 @@ Before you start the lab, I wanted to add a few quick things:
 	- Switch platform to either android or iOS.
 	- Add the AR Foundation package and either the Google ARCore or Apple ARKit package to the project (**do not use the AR bundle**).
 	- Restart the editor
-	- Change player settings like in the [lab 1 instructions].
+	- Change player settings like in the lab 1 instructions.
 	- Enable **ARCore** or **ARKit** support in **XR Plug-in Management** (in the project settings tab)
 	- Delete the main camera from the view hierarchy
 	- Add an **ARSession** and an **XR origin** to the scene hierarchy
