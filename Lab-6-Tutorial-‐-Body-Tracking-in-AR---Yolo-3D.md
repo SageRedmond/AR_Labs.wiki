@@ -1,3 +1,6 @@
+## Mediapipe pose docs link
+https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker
+
 ## Forward
 - Unlike iOS, android (ARCore) does not support body/pose tracking. 
 - Developing an ARFoundation body tracking app is relatively easy on iOS (it's about as complex as face tracking). However, since the majority of the class use android, an alternate approach needed to be taken.
