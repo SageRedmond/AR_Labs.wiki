@@ -38,7 +38,7 @@ Then we'll setup a scene to attach game objects to any of the tracked body parts
 	- Copy this entire folder into your Unity Projects Assets folder
 	- ![Pasted image 20250310093305](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Lab6_Images/Pasted%20image%2020250310093305.png)
 	- The StreamingAssets folder is a very important folder. It is where you store text files that you want included in a build for a mobile app.
-6. In Unity, go to **Assets > MediaPipeUnity > Scenes**.
+6. In Unity, go to **Assets > MediaPipeUnity > Samples > Scenes**.
 	- You'll see something called **AppSettings**. Click this and look at the inspector
 	- ![Pasted image 20250310093619](https://github.com/SageRedmond/AR_Labs/blob/WikiImages/Images/Lab6_Images/Pasted%20image%2020250310093619.png)
 7. Change the following settings
