@@ -8,4 +8,4 @@ Welcome to the AR_Labs wiki!
 * [Lab 3 Tutorial - Photogrammetry and Importing Models](https://github.com/SageRedmond/AR_Labs/wiki/Lab-3)
 * [Lab 4 Tutorial - Persistent AR and digital twins](https://github.com/SageRedmond/AR_Labs/wiki/Lab-4)
 * [Lab 5 Tutorial - Face Tracking and applying face filters](https://github.com/SageRedmond/AR_Labs/wiki/Lab-5)
-* [Lab 6 Tutorial - Body Tracking in AR + Yolo 3D]() WIP
+* [Lab 6 Tutorial - Body Tracking in AR + Yolo 3D](https://github.com/SageRedmond/AR_Labs/wiki/Lab-6-Tutorial-%E2%80%90-Body-Tracking-in-AR---Yolo-3D)
