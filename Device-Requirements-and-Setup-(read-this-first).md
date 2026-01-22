@@ -6,7 +6,6 @@ Follow the instructions [here](https://docs.unity3d.com/hub/manual/InstallHub.ht
 - When it opens, create or sign into a Unity account.
 - You will be prompted to install the Unity 6 editor.
 - Ensure you install the build support for the phone model you will be using (Android and iOS)
-
 ## Android
 - Android's library for augmented reality is called **ARCore**.
 - Every phone that supports ARCore can be found [here](https://developers.google.com/ar/devices) (ctrl+f your phones model to see if it's on this list)
@@ -76,3 +75,8 @@ If you see a prompt either on your mac's screen or on the iPhone's screen saying
 4. Under "**Developer App**", you should see  the email of your apple account. Click it
 5. On the next screen. there will be some blue text asking if you want to trust this developer. Do it
 Code upload should now work
+
+## XR Simulator
+If you don't have an iPhone or Android device that can support, you can do the first three labs by using Unity's built in XR Simulator. 
+- Labs 4-6 will be done in pairs, and you can pair with someone who has a supported device.
+- In the mean time, install Android support and use XR simulator related instructions in the lab sheets
