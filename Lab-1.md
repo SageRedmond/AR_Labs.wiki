@@ -17,7 +17,7 @@ For more detailed information, check out googles guide [here](https://developers
 	- Check under the latest version of the editor for the word iOS/android. If you see it, skip to step 2. otherwise, continue reading.
 	- Click the gear icon next to the editor version.
 	  
-	  <img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab1_Images/Screenshot%202024-12-16%20at%2013.42.19.png" width="70%">
+	  <img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab1_Images/Screenshot%202026-01-22%20at%2014.18.26.png" width="70%">
 	- Click "Add modules"
 		- If you are building to an iOS device, check "**iOS Build Support**" (Approx. 800 MB)(Install Time Approx 1 minute)
 		- If building to an android device, check "**Android Build Support**", including the SDK, NDK and OpenJDK (2.15GB) (Install Time Approx 7 minutes)
