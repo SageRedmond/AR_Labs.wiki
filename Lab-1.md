@@ -1,4 +1,3 @@
-
 [Basic Plane Detection YouTube Tutiorial](https://www.youtube.com/watch?v=mDLmqhhY-6g&t=154s)
 
 [Placing Objects YouTube Tutorial](https://youtu.be/lYDfV-GaKQA?si=fv6GveTk6SV7WJTp)
@@ -35,7 +34,7 @@ For more detailed information, check out googles guide [here](https://developers
 9. On the left side, switch from "In Project" to "Unity Registry".
 10. Type "AR" into the search bar
 	- **Important: Avoid the AR Bundle**. It includes a package for supporting Magic leap, which overrides and breaks some of the other AR packages and scripts. 
-	- If you are using Android, select the "**Google ARCore XR Plugin**" package
+	- If you are using Android or the simulator, select the "**Google ARCore XR Plugin**" package
 	- If you are using iOS, select the "**Apple ARKit XR Plugin**" package.
 	- Both these packages will install "**ARFoundation**" as a dependency, the main library Unity uses to create cross platform AR apps.
 11. Restart the editor. 
@@ -60,9 +59,20 @@ For more detailed information, check out googles guide [here](https://developers
 		- Select the iOS tab (Apple logo) and check "Apple ARKit" under Plug-in providers
 	- For Android
 		- Select the Android tab (Android logo) and check "Google ARCore" under Plug-in providers
+	- For Simulator
+		- Select the Windows, Mac, Linux tab (Pc monitor logo), and check "XR Simulation"
 17. Close the Project Settings window.
 
 Your project folder is now setup for AR development!
+
+### XR Simulator Only
+[Simulation Documentation](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@6.3/manual/xr-simulation/simulation-getting-started.html)
+
+Back in the editor, go to the top bar and navigate to Window > XR > AR Foundation > XR Environment to open the [XR Environment view](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@6.3/manual/xr-simulation/simulation-xr-environment-view.html).
+- Start the sim by pressing the play button at the top of the editor.
+- To Navigate, hold right click to look around, and use WSAD to move around.
+From this moment on, if using the simulater, ignore any instructions that relate to building and running the app on a smartphone.
+
 ### Unity Editor Layout
 The below image labels the different windows of the unity editor. I'll be using the terms shown throughout the lab instructions, so take a second to familiarise yourself.
 
@@ -83,9 +93,8 @@ One way to add objects to Unity scene is by right clicking (or ctrl+click on mac
 
 	<img src="https://europe1.discourse-cdn.com/unity/original/4X/9/7/c/97cf59fe3817e17ece8cbd2a4e2d072e75f7ec14.jpeg" width="90%">
 8. Next, go to File > Build Profiles again
-9. On the left side panel, click "Scene List".  Click "Add Open Scene". This tells unity to include the scene we have modified in the build. 
-10. Still on the Build Profiles window, 
-11. Plug in your smartphone. If you haven't set it up for development yet, go back to [Device Requirements and Setup](https://github.com/SageRedmond/AR_Labs/wiki/Device-Requirements-and-Setup-(read-this-first)) to see how. Select "Android" or "iOS" again, then click "Build and Run"
+9. On the left side panel, click "Scene List".  Click "Add Open Scene". This tells unity to include the scene we have modified in the build.  
+10. Plug in your smartphone. If you haven't set it up for development yet, go back to [Device Requirements and Setup](https://github.com/SageRedmond/AR_Labs/wiki/Device-Requirements-and-Setup-(read-this-first)) to see how. Still on the Build Profiles window, select "Android" or "iOS" again, then click "Build and Run"
 	- In the file explorer / finder window that opens, create a new folder called "Build", then choose it as the target folder.
 	- (iOS Only) Whenever you rebuild to iOS, you'll have the option to either "Append" or "Replace" the folders contents. Choose append if you want the build to go quickly. Choose replace if you want to cleanly rebuild the project from scratch (Helpful if you added a new package or if you think something broke during a build). 
 ### (iOS only) The xcode project
@@ -124,60 +133,82 @@ Now we are set up, lets to the most famous example of an AR application: *Placin
 		- A coding IDE (VScode, Visual Studios, etc).
 5. Paste this script in:
 ```C#
-using System.Collections;
 using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.XR.ARFoundation;
 using UnityEngine.XR.ARSubsystems;
-using EnhancedTouch = UnityEngine.InputSystem.EnhancedTouch;
 
 /* 
 RequireComponent ensures the object this script is attached to has
-    an ARRaycastManager, ARPlaneManager. 
+    an ARRaycastManager. 
 If you haven't guessed it yet, we will be attaching this script to the XR Origin Object
 */
-[RequireComponent(typeof(ARRaycastManager), typeof(ARPlaneManager))]
+[RequireComponent(typeof(ARRaycastManager))]
 public class PlaceObject : MonoBehaviour
 {
     // The SerializeField attribute forces Unity to "serialize" a private field.
     // This makes it modifiable in the Editor's inspector window.
     [SerializeField] private GameObject m_objectPrefab;
 
-    private ARRaycastManager aRRaycastManager;
-    private ARPlaneManager aRPlaneManager;
+    // A refrence to the component managing tapping on the screen
+    private InputAction m_PressAction;
 
+    private ARRaycastManager aRRaycastManager;
     private List<ARRaycastHit> m_hits = new List<ARRaycastHit>();
 
     private void Awake()
     {
-        // While loading, store a refrence to the raycast manager and the plane manager
+        m_PressAction = new InputAction("touch", binding: "<Pointer>/press");
+
+        // ctx: Context
+
+        // If a touch has started, call OnPressBegin()
+        m_PressAction.started += ctx =>
+        {
+            if (ctx.control.device is Pointer device)
+            {
+                OnPressBegin(device.position.ReadValue());
+            }
+        };
+
+        // If a touch is being performed, call OnPress()
+        m_PressAction.performed += ctx =>
+        {
+            if (ctx.control.device is Pointer device)
+            {
+                OnPress(device.position.ReadValue());
+            }
+        };
+
+        // If a touch is stopped or canceled, call OnPressCancel()
+        m_PressAction.canceled += _ => OnPressCancel();
+
+        // While loading, store a refrence to the raycast manager
         // that is also attached to the object the script is on.
         aRRaycastManager = GetComponent<ARRaycastManager>();
-        aRPlaneManager = GetComponent<ARPlaneManager>();
     }
 
     private void OnEnable()
     {
-        EnhancedTouch.EnhancedTouchSupport.Enable();
-        // Subscribe to onFingerDown action event, assigning the FingerDown method
-        EnhancedTouch.Touch.onFingerDown += FingerDown;
+        m_PressAction.Enable();
     }
 
     private void OnDisable()
     {
-        EnhancedTouch.EnhancedTouchSupport.Disable();
-        EnhancedTouch.Touch.onFingerDown -= FingerDown;
+        m_PressAction.Disable();
     }
 
-    private void FingerDown(EnhancedTouch.Finger finger)
+    private void OnDestroy()
     {
-        // Don't do anything if there are multiple fingers on the screen
-        if (finger.index != 0) return;
+        m_PressAction.Dispose();
+    }
 
+    private void OnPress(Vector3 position)
+    {
         // Cast a ray from the touched point on the screen.
         // If it touches an AR plane, append a valid hit to the "m_hits" array.
-        if (aRRaycastManager.Raycast(finger.currentTouch.screenPosition, m_hits, TrackableType.PlaneWithinPolygon))
+        if (aRRaycastManager.Raycast(position, m_hits, TrackableType.PlaneWithinPolygon))
         {
             foreach (ARRaycastHit hit in m_hits)
             {
@@ -187,9 +218,11 @@ public class PlaceObject : MonoBehaviour
             }
         }
     }
+
+    private void OnPressBegin(Vector3 position) { }
+
+    private void OnPressCancel() { }
 }
-
-
 ```
 
 5. Back to the editor, click the XR Origin object again in the hierarchy, then click "Add component" in the inspector window in the right.
@@ -229,47 +262,3 @@ Unity projects are large. If you want to decrease the size of a project, either 
 - Packages
 - ProjectSettings
 The rest (e.g. the Library folder) can be ignored with a `.gitignore` or just deleted. They will be recreated whenever you open the project in the unity editor.
-
-## Extra - plane filtering and rotating objects to face the camera
-1. Create a new AR object prefab 
-	- I made another Cube and called it "ArPlanePrefab"
-2. Open the PlaceObject script again
-3. Replace the line `[SerializeField] private GameObject objectPrefab;` with:
-
-```C#
-[SerializeField] private GameObject PlaneObjectPrefab;
-[SerializeField] private GameObject WallAndRoofObjectPrefab;
-```
-4. Modify the FingerDown() function with the following code:
-```C#
-private void FingerDown(EnhancedTouch.Finger finger){
-        //Don't do anything if there are multiple fingers on the screen
-        if(finger.index != 0) return;
-
-        if (aRRaycastManager.Raycast(finger.currentTouch.screenPosition, hits, TrackableType.PlaneWithinPolygon)){
-            foreach(ARRaycastHit hit in hits){
-                Pose pose = hit.pose;
-
-                if (aRPlaneManager.GetPlane(trackableId: hit.trackableId).alignment == PlaneAlignment.HorizontalUp){
-                    GameObject obj = Instantiate(original: PlaneObjectPrefab, position: pose.position, rotation: pose.rotation);
-
-                    Vector3 objectPosition = obj.transform.position;
-                    Vector3 cameraPosition = Camera.main.transform.position;
-                    Vector3 direction = cameraPosition - objectPosition;
-                    Vector3 targetRotationEuler = Quaternion.LookRotation(forward: direction).eulerAngles;
-                    Vector3 scaledEular = Vector3.Scale(targetRotationEuler, obj.transform.up.normalized); // (0, 1, 0)
-                    Quaternion targetRotation = Quaternion.Euler(scaledEular);
-                    obj.transform.rotation = obj.transform.rotation * targetRotation;
-                }
-                else{
-                    GameObject obj = Instantiate(original: WallAndRoofObjectPrefab, position: pose.position, rotation: pose.rotation);
-                }
-            }
-        }
-    }
-```
-5. Click on XR origin. In the inspector window, do the following under the Place Object Script
-	-  Drag prefab you made for the plane detection part, to 'Wall and Roof Object Prefab' slot
-	- Drag your newly made ArPlanePrefab into the 'Plane Object Prefab' slot
-		<img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab1_Images/Screenshot%202024-12-18%20at%2013.32.50.png" width="70%">
-6. Build and Run the app
