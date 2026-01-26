@@ -84,7 +84,7 @@ Once this lab is done, I highly recommend going through the developer docs and t
 12. Build and run the app. When you look around the lab with your phone, you should see the point cloud snap in place. 
 	- This is the localisation algorithm at work.
 
-## Part 2 - Adding Content
+### Part 2 - Adding Content
 1. Return the **Render Mode** of the 116950-RoboticsLab-vis object back to "**Editor Only**"
 2. Under the **XR Space**, create an empty object called "**Content**".
 3. Create a cube (or any 3D object you want. You could reuse one of the planet prefabs from Lab 2) 
