@@ -1,6 +1,8 @@
 [Immersal Developer Docs](https://developers.immersal.com/docs/)
 
 Note this lab will begin with a demonstration of how to conduct a room scan.
+Also note that this and the remaining labs will not work in the XR Simulator
+
 ## Introduction
 
 Anchoring AR assets to an object or image in the real world is great for most applications, but the downside is that everything is relative to your starting position. Without storing some sort of scene context, the apps knowledge of the assets positions is destroyed when the app is closed. 
