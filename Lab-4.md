@@ -99,3 +99,45 @@ I tried to place the cube so that it was in the centre of the room.
 When the app localises, the cube should be in the spot you placed it! That cube will now persist in the space.
 If someone else were to open a copy of your app on another device, both of you would see the cube in the exact same spot. 
 If you were to setup some multiplayer communication, can you could both move the cube around!
+
+### Optional Part 3 - Adding Occlusion
+In it's current state, 3D objects you place in the scene will be visible through walls and desks. 
+Both ARCore and ARKit support occlusion, by which we mean they create a depth map along side the point cloud, and any virtual content that would be behind a real world object gets occluded (Reality Blending in Pokemon go uses this concept). 
+
+But this is processor intensive and hardware specific, and not great for room-scale applications anyway. So instead, we are going to use a trick.
+If you use photogrammetry like in the last lab, we can create a 3D model of the room to use!
+1. From [the labs github](https://github.com/SageRedmond/AR_Labs/tree/main/Lab4_MapData), download the "**RoboticsLab.fbx**" file.
+2. Import it into your unity project, 
+	- Click the model in assets to see "Robotics Lab Import Settings" in the inspector
+	- Switch to the materials pane
+	- Extract the **material** and **textures**.
+3. Under the "**Content**" object we made earlier, create a new **empty object** called **Room**.
+4. Drag the robotics lab model under the **Room** object in the hierarchy. 
+
+<img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab%204%20Images/Screenshot%202025-02-21%20at%2012.58.44.png" width="40%">
+
+5. Scale it (x, y and z to 96), rotate it, move it about until it **roughly** aligns with the point cloud. (Don't bother trying to get it exact. That could take a while)
+
+   <img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab%204%20Images/Screenshot%202025-02-21%20at%2013.05.24.png" width="40%">
+   
+6. With the room model selected in the hierarchy, rename it to "**RoboticsLab-Editor**"
+7. Next right-click on it, then duplicate it. Rename the clone "**RoboticsLab-Occlusion**"
+
+<img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab%204%20Images/Screenshot%202025-02-21%20at%2013.07.40.png" width="40%">
+
+8. Select **RoboticsLab-Editor**. Under it's name there is a drop-down for a _tag_. Change it from "**Untagged**" to "**EditorOnly**". 
+	- This means that the model won't be included in the build of our app. It's a better reference for placing AR objects.
+9. Create a folder inside Assets/ called "_materials_". Inside this folder, **Right click > Create > Rendering > Material**. Name it "**OcclusionSurface**"
+10. Click on this material, then in the inspector, change the shader dropdown (under the materials name), to VR/SpatialMapping/Occlusion
+
+<img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages
+/Images/Lab%204%20Images/Screenshot%202025-02-21%20at%2013.11.13.png" width="50%">
+
+11. Now click on the **RoboticsLab-Occlusion** object, then drag the new material into the inspector to apply it to the object. 
+	- Alternatively, you can hide the **RoboticsLab-Editor** briefly by clicking the eye icon beside it in the **Hierarchy**, then drag the **OcclusionSurface** material onto the **RoboticsLab-Occlusion** object. Both ways work.
+12. Hide the **RoboticsLab-Editor** object as it says above. You should see that **RoboticsLab-Occlusion** object has gone grey.
+<img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab%204%20Images/Screenshot%202025-02-21%20at%2013.12.38.png" width="40%">
+
+13. Move your 3D object behind something in the environment.
+14. Build and Run
+Now you should see that if you move the camera behind an a wall or one of the lab benchs in your scene, your 3D object should no longer be visible!
