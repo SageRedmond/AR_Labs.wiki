@@ -42,7 +42,7 @@ Once this lab is done, I highly recommend going through the developer docs and t
 		- Change player settings like in the [lab 1 instructions].
 		- Enable **ARCore** or **ARKit** support in **X Plug-in Management** (in the project settings tab)
 
-2. Go to Window > Package Management > Package Manager, click the **+** button in the top left corner, and select _"Add package from Git URL"_
+2. Go to Window > Package Management > Package Manager, click the **+** button in the top left corner, and select _"Install package from Git URL"_
 	- Use this URL: 
   ```
   https://github.com/immersal/imdk-unity.git
@@ -84,7 +84,7 @@ Once this lab is done, I highly recommend going through the developer docs and t
 12. Build and run the app. When you look around the lab with your phone, you should see the point cloud snap in place. 
 	- This is the localisation algorithm at work.
 
-### Part 2 - Adding Content
+## Part 2 - Adding Content
 1. Return the **Render Mode** of the 116950-RoboticsLab-vis object back to "**Editor Only**"
 2. Under the **XR Space**, create an empty object called "**Content**".
 3. Create a cube (or any 3D object you want. You could reuse one of the planet prefabs from Lab 2) 
@@ -130,8 +130,7 @@ If you use photogrammetry like in the last lab, we can create a 3D model of the 
 9. Create a folder inside Assets/ called "_materials_". Inside this folder, **Right click > Create > Rendering > Material**. Name it "**OcclusionSurface**"
 10. Click on this material, then in the inspector, change the shader dropdown (under the materials name), to VR/SpatialMapping/Occlusion
 
-<img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages
-/Images/Lab%204%20Images/Screenshot%202025-02-21%20at%2013.11.13.png" width="50%">
+<img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab%204%20Images/Screenshot%202025-02-21%20at%2013.11.13.png" width="50%">
 
 11. Now click on the **RoboticsLab-Occlusion** object, then drag the new material into the inspector to apply it to the object. 
 	- Alternatively, you can hide the **RoboticsLab-Editor** briefly by clicking the eye icon beside it in the **Hierarchy**, then drag the **OcclusionSurface** material onto the **RoboticsLab-Occlusion** object. Both ways work.
