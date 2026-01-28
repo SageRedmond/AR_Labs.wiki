@@ -1,3 +1,4 @@
+
 [Basic Plane Detection YouTube Tutiorial](https://www.youtube.com/watch?v=mDLmqhhY-6g&t=154s)
 
 [Placing Objects YouTube Tutorial](https://youtu.be/lYDfV-GaKQA?si=fv6GveTk6SV7WJTp)
@@ -49,11 +50,11 @@ For more detailed information, check out googles guide [here](https://developers
 		- Scroll down to "Minimum iOS Version". make sure it is "11.0" or greater.
 		- Check the box next to "Requires ARKit Support"
 	- For Android
-		- Scroll down to Identification > Minimum API Level. Set it to "API level 24"
-		- Scroll up to 'Rendering' and un-check "Auto Graphics API
+		- Scroll down to Identification > Minimum API Level. Set it to "API level 25"
+		- Scroll up to 'Rendering' and un-check "Auto Graphics API"
 		- Remove "Vulkan" from the list of graphics APIs by selecting it and clicking the minus button in the bottom right corner
 		- Scroll down to Configuration > Scripting backend. Make sure it is IL2CPP
-		- Scroll down to Configuration > target architectures, then ensure both ARMv7 and ARM64 are enabled
+		- Scroll down to Android Application Configuration > target architectures, then ensure both ARMv7 and ARM64 are enabled
 16. Still in the Project Settings window, select "XR Plug-in Management" from the menu on the left
 	- For iOS
 		- Select the iOS tab (Apple logo) and check "Apple ARKit" under Plug-in providers
@@ -66,7 +67,7 @@ For more detailed information, check out googles guide [here](https://developers
 Your project folder is now setup for AR development!
 
 ### XR Simulator Only
-[Simulation Documentation](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@6.3/manual/xr-simulation/simulation-getting-started.html)
+[Documentation](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@6.3/manual/xr-simulation/simulation-getting-started.html)
 
 Back in the editor, go to the top bar and navigate to Window > XR > AR Foundation > XR Environment to open the [XR Environment view](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@6.3/manual/xr-simulation/simulation-xr-environment-view.html).
 - Start the sim by pressing the play button at the top of the editor.
@@ -262,3 +263,49 @@ Unity projects are large. If you want to decrease the size of a project, either 
 - Packages
 - ProjectSettings
 The rest (e.g. the Library folder) can be ignored with a `.gitignore` or just deleted. They will be recreated whenever you open the project in the unity editor.
+
+
+---
+## Extra - plane filtering and rotating objects to face the camera
+1. Create a new AR object prefab 
+	- I made another Cube and called it "ArPlanePrefab"
+2. Open the PlaceObject script again
+3. Replace the line `[SerializeField] private GameObject objectPrefab;` with:
+
+```C#
+[SerializeField] private GameObject PlaneObjectPrefab;
+[SerializeField] private GameObject WallAndRoofObjectPrefab;
+```
+4. Modify the FingerDown() function with the following code:
+```C#
+private void FingerDown(EnhancedTouch.Finger finger){
+        //Don't do anything if there are multiple fingers on the screen
+        if(finger.index != 0) return;
+
+        if (aRRaycastManager.Raycast(finger.currentTouch.screenPosition, hits, TrackableType.PlaneWithinPolygon)){
+            foreach(ARRaycastHit hit in hits){
+                Pose pose = hit.pose;
+
+                if (aRPlaneManager.GetPlane(trackableId: hit.trackableId).alignment == PlaneAlignment.HorizontalUp){
+                    GameObject obj = Instantiate(original: PlaneObjectPrefab, position: pose.position, rotation: pose.rotation);
+
+                    Vector3 objectPosition = obj.transform.position;
+                    Vector3 cameraPosition = Camera.main.transform.position;
+                    Vector3 direction = cameraPosition - objectPosition;
+                    Vector3 targetRotationEuler = Quaternion.LookRotation(forward: direction).eulerAngles;
+                    Vector3 scaledEular = Vector3.Scale(targetRotationEuler, obj.transform.up.normalized); // (0, 1, 0)
+                    Quaternion targetRotation = Quaternion.Euler(scaledEular);
+                    obj.transform.rotation = obj.transform.rotation * targetRotation;
+                }
+                else{
+                    GameObject obj = Instantiate(original: WallAndRoofObjectPrefab, position: pose.position, rotation: pose.rotation);
+                }
+            }
+        }
+    }
+```
+5. Click on XR origin. In the inspector window, do the following under the Place Object Script
+	-  Drag prefab you made for the plane detection part, to 'Wall and Roof Object Prefab' slot
+	- Drag your newly made ArPlanePrefab into the 'Plane Object Prefab' slot
+		<img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab1_Images/Screenshot%202024-12-18%20at%2013.32.50.png" width="70%">
+6. Build and Run the app
