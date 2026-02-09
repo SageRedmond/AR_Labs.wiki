@@ -6,6 +6,8 @@ Follow the instructions [here](https://docs.unity3d.com/hub/manual/InstallHub.ht
 - When it opens, create or sign into a Unity account.
 - You will be prompted to install the Unity 6 editor.
 - Ensure you install the build support for the phone model you will be using (Android and iOS)
+  - If you do not have a device, or if your device is incompatible, labs 1, 2 and 3 can be completed by using the built-in XR simulater
+
 ## Android
 - Android's library for augmented reality is called **ARCore**.
 - Every phone that supports ARCore can be found [here](https://developers.google.com/ar/devices) (ctrl+f your phones model to see if it's on this list)
