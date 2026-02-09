@@ -2,7 +2,7 @@
 In these labs, we will be using the **Unity editor 6.3.**  
 
 ### Installing the Unity Hub
-Follow the instructions [here](https://docs.unity3d.com/hub/manual/InstallHub.html) to install Unity Hub. For Linux users, make sure to restart your computer after instillation. 
+Follow the instructions [here](https://docs.unity3d.com/hub/manual/InstallHub.html) to install Unity Hub. For Linux users, scroll down to "Install the Unity Hub on Linux" in the instructions. Make sure to restart your computer after instillation. 
 - When it opens, create or sign into a Unity account.
 - You will be prompted to install the Unity 6 editor.
 - Ensure you install the build support for the phone model you will be using (Android and iOS)
