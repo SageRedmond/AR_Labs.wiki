@@ -17,7 +17,12 @@ Don't forget to click the play button on any gifs you see in these instructions.
 
 5. In the assets folder, create a new folder called "Images"
 6. Inside the Images folder, Right-click > Create > XR > "Reference Image Library"
-7. Download the image of Earth from [this Wikipedia article](https://en.wikipedia.org/wiki/Earth). Drag the image into the Images Folder
+7. Download the image of Earth using the below command in the terminal. Drag the downladed image into the "Images" folder you just made in Unity.
+
+``` BASH
+curl -o The_Blue_Marble.jpg https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab2_Planet_Images/The_Blue_Marble%2C_AS17-148-22727.jpg
+```
+
 8. Click the Reference Library, then click "**Add Images**" in the inspector, then drag the image of earth into the available slot
 
 <img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Pasted%20image%2020250107154841.png" width="50%">
@@ -103,10 +108,11 @@ public class ImageRecognition : MonoBehaviour
 
 15. Build and run your app
 	- Remember in Build Profiles to add the open scene, making sure that the image tracking scene we have just made is the only scene listed.
-	- If you are using the XR Simulator, read the instructions below first
+	- If using the XR Simulator, skip step 16 and read the "Images in the XR Simulator" instructions below first
 16. Open up [the earth image](https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/The_Earth_seen_from_Apollo_17.jpg/1024px-The_Earth_seen_from_Apollo_17.jpg) on your screen, then point the app camera at it.
 
-### If Using XR Simulator:
+### Images in the XR Simulator:
+(These instructions are only if you are using the XR Simulator for this lab)
 1. Open the XR Environment view.
 2. On the top bar of the scene, make sure DefualtSimulationEnvironment is selected
 3. On the right side of the top bar, there is a symbol of a pencil with a plus icon. Click it, then click "dublicate environment"
@@ -240,8 +246,13 @@ public class MultiImageTracking : MonoBehaviour
 
 <img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab2_Gifs/Screen%20Recording%202025-01-10%20at%2014.35.15.gif"  width="70%">
 
-6. Go to [this wiki](https://en.wikipedia.org/wiki/Jupiter) to get a picture of Jupiter.
-7. Exact same way a before, add the Jupiter image to the Refrence library. Make sure to name it "JupiterImage".
+6. Just like with the earth image, use the below command to download a picture of Jupiter.
+
+```bash
+curl -o Jupiter_OPAL_2024.png https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab2_Planet_Images/Jupiter_OPAL_2024.png
+```
+
+7. Exact same way as with the Earth image, add the Jupiter image to the Refrence library. Make sure to name it "JupiterImage".
 8. Create a "JupiterImage" object prefab, again the exact same way as you made the "EarthImage" prefab before. The jupiter model can be found in Planets of the Solar System/Prefabs
 9. Once finished, add the new prefab to **Placeable Prefabs**. 
 10. Build and run the app
