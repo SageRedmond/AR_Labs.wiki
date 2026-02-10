@@ -253,7 +253,8 @@ curl -o Jupiter_OPAL_2024.png https://raw.githubusercontent.com/SageRedmond/AR_L
 ```
 
 7. Exact same way as with the Earth image, add the Jupiter image to the Refrence library. Make sure to name it "JupiterImage".
-8. Create a "JupiterImage" object prefab, again the exact same way as you made the "EarthImage" prefab before. The jupiter model can be found in Planets of the Solar System/Prefabs
+8. Create a "JupiterImage" object prefab, again similar to the way you made the "EarthImage" prefab before. 
+	- Instead of going to Geometry folder to get the model, a Jupiter model can be found in **Planets of the Solar System/Prefabs**
 9. Once finished, add the new prefab to **Placeable Prefabs**. 
 10. Build and run the app
 	- If you are using the XR simulator, we will need to modify the ImageTrackingLab by clicking the pencil icon again, then clicking "edit environment".
