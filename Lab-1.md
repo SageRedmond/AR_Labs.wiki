@@ -66,13 +66,16 @@ For more detailed information, check out googles guide [here](https://developers
 
 Your project folder is now setup for AR development!
 
+
 ### XR Simulator Only
 [Documentation](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@6.3/manual/xr-simulation/simulation-getting-started.html)
-
+(Ignore this section if not using the simulater)
 Back in the editor, go to the top bar and navigate to Window > XR > AR Foundation > XR Environment to open the [XR Environment view](https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@6.3/manual/xr-simulation/simulation-xr-environment-view.html).
 - Start the sim by pressing the play button at the top of the editor.
 - To Navigate, hold right click to look around, and use WSAD to move around.
 From this moment on, if using the simulater, ignore any instructions that relate to building and running the app on a smartphone.
+
+---
 
 ### Unity Editor Layout
 The below image labels the different windows of the unity editor. I'll be using the terms shown throughout the lab instructions, so take a second to familiarise yourself.
