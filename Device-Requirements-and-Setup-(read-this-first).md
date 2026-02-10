@@ -2,13 +2,29 @@
 In these labs, we will be using the **Unity editor 6.3.**  
 
 ### Installing the Unity Hub
-Follow the instructions [here](https://docs.unity3d.com/hub/manual/InstallHub.html) to install Unity Hub. For Linux users, scroll down to "Install the Unity Hub on Linux" in the instructions. Make sure to restart your computer after instillation. 
+Follow the instructions [here](https://docs.unity3d.com/hub/manual/InstallHub.html) to install Unity Hub. For Linux users, scroll down to "Install the Unity Hub on Linux" in the instructions. Make sure to restart your computer after instillation.
 - When it opens, create or sign into a Unity account.
 - You will be prompted to install the Unity 6 editor.
 - Ensure you install the build support for the phone model you will be using (Android and iOS)
-  - If you do not have a device, or if your device is incompatible, labs 1, 2 and 3 can be completed by using the built-in XR simulater
 
-## Android
+## Blender
+- For lab 3 you will be using blender to clean up a photo-scanned 3d model. 
+- Download instructions can be found [here](https://www.blender.org/download/)
+
+## The Smartphone
+- These labs allow students to use their personal smartphone.
+- However, you must check first that your phone is compatible.
+- If you want to use an Android phone, you can use any kind of computer.
+- If you have an iPhone, **you must use a Mac computer** to complete this lab.
+	- If your iPhone is version 26, your mac needs to be the latest version of macOS.
+- Read on to check the requirements for your phone.
+- If for any reason you can't use your phone for these labs, then you may use the [[#XR Simulator | XR Simulator]] to complete labs 1, 2, and 3. 
+- Labs 4, 5, and 6 we will team people up or provide and android phone.
+
+<img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/iphoneAndroidDevComputer.png" width="70%">
+
+---
+## Android Requirements
 - Android's library for augmented reality is called **ARCore**.
 - Every phone that supports ARCore can be found [here](https://developers.google.com/ar/devices) (ctrl+f your phones model to see if it's on this list)
 ### Hardware Needs
@@ -41,6 +57,7 @@ After enabling Developer mode, a new "**Developer Options**" menu will be availa
 1. Switch the USB mode on the phone to either "File Transfer" or "PTP"
 2. Plug the phone into the computer
 3. Follow the prompt on the phone screen to trust the computer
+---
 ## iOS
 Apples version of an AR Library is called **ARKit** and has a lot more features, such as native body tracking, object tracking, and mesh reconstruction (if the device has a Lidar).
 
@@ -78,7 +95,10 @@ If you see a prompt either on your mac's screen or on the iPhone's screen saying
 5. On the next screen. there will be some blue text asking if you want to trust this developer. Do it
 Code upload should now work
 
+---
 ## XR Simulator
-If you don't have an iPhone or Android device that can support, you can do the first three labs by using Unity's built in XR Simulator. 
+If you don't have an iPhone or Android device that is supported, you can do the first three labs by using Unity's built in XR Simulator. 
 - Labs 4-6 will be done in pairs, and you can pair with someone who has a supported device.
 - In the mean time, install Android support and use XR simulator related instructions in the lab sheets
+- Ignore lab instructions related to changing settings for iPhone, or uploading code to a phone
+- Setup instructions are under "Creating a new project" in the Lab 1 instructions
