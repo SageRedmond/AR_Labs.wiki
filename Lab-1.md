@@ -34,22 +34,22 @@ For more detailed information, check out googles guide [here](https://developers
 8. Open Window > Package management > Package manager. Another window will open.
 9. On the left side, switch from "In Project" to "Unity Registry".
 10. Type "AR" into the search bar
-	- **Important: Avoid the AR Bundle**. It includes a package for supporting Magic leap, which overrides and breaks some of the other AR packages and scripts. 
+	- **Important: Avoid the bundle called "AR"**. It includes a package for supporting Magic leap, which overrides and breaks some of the other AR packages and scripts. 
 	- If you are using Android or the simulator, select the "**Google ARCore XR Plugin**" package
 	- If you are using iOS, select the "**Apple ARKit XR Plugin**" package.
 	- Both these packages will install "**ARFoundation**" as a dependency, the main library Unity uses to create cross platform AR apps.
-11. Restart the editor. 
-	- If you see this warning, select "Yes"
+11. Restart the editor by closing and reopening. 
+	- On Mac only, if you see this warning, select "Yes"
 	<img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab1_Images/Screenshot%202024-12-16%20at%2014.21.02.png" width="20%">
 12. Go to Edit > Project Settings
 13. Select 'Player' from the menu on the left
 14. At the top put in a company name and a product name. 
-15. At the top you should see the Apple or Android logo. Under Other Settings we'll need to change some settings
+15. At the top you should see the Apple or Android logo. Under Other Settings we'll need to change some settings. if you are using the XR simulater, follow the android instructions.
 	- For iOS
 		- Find "Overide Default Bundle Identifier", and uncheck the box.
 		- Scroll down to "Minimum iOS Version". make sure it is "11.0" or greater.
 		- Check the box next to "Requires ARKit Support"
-	- For Android
+	- For Android and XR Simulater
 		- Scroll down to Identification > Minimum API Level. Set it to "API level 25"
 		- Scroll up to 'Rendering' and un-check "Auto Graphics API"
 		- Remove "Vulkan" from the list of graphics APIs by selecting it and clicking the minus button in the bottom right corner
@@ -60,7 +60,7 @@ For more detailed information, check out googles guide [here](https://developers
 		- Select the iOS tab (Apple logo) and check "Apple ARKit" under Plug-in providers
 	- For Android
 		- Select the Android tab (Android logo) and check "Google ARCore" under Plug-in providers
-	- For Simulator
+	- For XR Simulator
 		- Select the Windows, Mac, Linux tab (Pc monitor logo), and check "XR Simulation"
 17. Close the Project Settings window.
 
