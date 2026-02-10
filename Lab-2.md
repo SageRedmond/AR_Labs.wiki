@@ -8,7 +8,7 @@ Note that this lab contains 2 optional extensions. Only Part 1 needs to be compl
 Don't forget to click the play button on any gifs you see in these instructions.
 ## Part 1. Tracking a single Image
 - Start by creating a new scene in the same unity project as the last lab (instructions below), or by creating a new project from scratch (the first steps from the last lab).
-1. In the projects tab, there should be a folder called "Scenes". Right click inside it, then go Create \> Scene. Name it whatever you want
+1. In the projects tab, there should be a folder called "Scenes". Right click inside it, then go Create \> Scene. Name it whatever you want. Double-click on the newly created scene to open it.
 2. Delete the Main Camera, then create a new **ARSession** and **XR origin** object just like in the previous lab
 3. Click on the XR Origin object to open it in the inspector
 4. Click "**Add Component**", then select the "AR Tracked Image Manager".
