@@ -96,7 +96,9 @@ As an additional step, I would do the following:
 - Add another decimate modifier to the model, then play with the ratio until the number of faces is less than 10,000.
 - This is to further reduce the size of the model, making it better for AR applications ([source](https://3d-ace.com/blog/polygon-count-in-3d-modeling-for-game-assets/))
 After clean up, my model looks like this:
+
 <img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/lab3_3.png"  width="70%">
+
 ### Exporting from Blender:
 1. Go to **Object mode**, then make sure the **model is selected**
 2. Click **File > Export > FBX**
