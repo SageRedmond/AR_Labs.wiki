@@ -102,7 +102,7 @@ If you were to setup some multiplayer communication, can you could both move the
 
 ### Optional Part 3 - Adding Occlusion
 In it's current state, 3D objects you place in the scene will be visible through walls and desks. 
-Both ARCore and ARKit support occlusion, by which we mean they create a depth map along side the point cloud, and any virtual content that would be behind a real world object gets occluded (Reality Blending in Pokemon go uses this concept). 
+Both ARCore and ARKit support occlusion, by which we mean they create a depth map along side the point cloud, and any virtual content that would be behind a real world object gets occluded (Reality Blending in Pokemon Go uses this concept). 
 
 But this is processor intensive and hardware specific, and not great for room-scale applications anyway. So instead, we are going to use a trick.
 If you use photogrammetry like in the last lab, we can create a 3D model of the room to use!
