@@ -1,7 +1,6 @@
 [Immersal Developer Docs](https://developers.immersal.com/docs/)
 
-Note this lab will begin with a demonstration of how to conduct a room scan.
-Also note that this and the remaining labs will not work in the XR Simulator
+Note that this and the remaining labs will not work in the XR Simulator. To complete this lab, please pair up with someone who has a phone or tablet that works with Unity AR.
 
 ## Introduction
 
