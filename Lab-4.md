@@ -52,8 +52,8 @@ Once this lab is done, I highly recommend going through the developer docs and t
 
  - You might see an error or warning crop up about packages with invalid signatures. As of the last time I edited these sheets (January 2026), this is a known bug in the Unity Package manager. Ignore these for now.
 
-3. Restart the editor again. A window should pop up saying **_Project Validation_**. If it doesn't, open it from the top bar of the unity window with **Immersal SDK > Project Validation**
-	- Click **Fix all**
+3. Restart the editor again. A window should pop up saying **_Project Validation_**. If it doesn't, open it from the top bar of the unity window with **Immersal SDK > Project Validation** (pictured below)
+	- Click **Fix all** on the window that pops up
 
 	<img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs /WikiImages/Images/Lab%204%20Images/Screenshot%202025-02-20%20at%2014.52.40.png" width="70%">
 
