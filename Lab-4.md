@@ -138,5 +138,7 @@ If you use photogrammetry like in the last lab, we can create a 3D model of the 
 <img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab%204%20Images/Screenshot%202025-02-21%20at%2013.12.38.png" width="40%">
 
 13. Move your 3D object behind something in the environment.
-14. Build and Run
+14. Build and Run.
+
+
 Now you should see that if you move the camera behind an a wall or one of the lab benchs in your scene, your 3D object should no longer be visible!
