@@ -3,8 +3,9 @@
 Note that this and the remaining labs will not work in the XR Simulator. To complete this lab, please pair up with someone who has a phone or tablet that works with Unity AR.
 
 ## Introduction
+For an AR experience in a room, how do you make sure that your digital assets show up in the same place, regardless of where everyone started looking through their phone?
 
-Anchoring AR assets to an object or image in the real world is great for most applications, but the downside is that everything is relative to your starting position. Without storing some sort of scene context, the apps knowledge of the assets positions is destroyed when the app is closed. 
+Anchoring AR assets to an object or image in the real world is a way to do this (the first 3 labs), and is great for most applications, but the downside is that everything is relative to your starting position. Without storing some sort of scene context, the apps knowledge of the assets positions is destroyed when the app is closed. 
 To create a persistent AR application, you'll need two things; a map, and a way to figure out where you are in that map.
 
 This opens up many possibilities; Multiplayer AR, indoor-navigation, guided-tours, displaying information over machines in industrial settings, adding AR to spectator sports and other forms of entertainments, etc.
