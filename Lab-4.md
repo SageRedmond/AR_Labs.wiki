@@ -23,7 +23,7 @@ Once this lab is done, I highly recommend going through the developer docs and t
 
 ## Quick Unity Hint
 - It's handy to be able to move about a scene freely. Moving about a unity scene usually involves a combination of panning and rotating.
-- However, if you hold right click, you can move about your scene freely using the W, A, S, D, Q, and E keys
+- However, if you hold right click on the mouse, you can move about your scene freely using the W, A, S, D, Q, and E keys
 	- W : Forward
 	- A : Left
 	- S : Back
@@ -40,7 +40,7 @@ Once this lab is done, I highly recommend going through the developer docs and t
 		- Add the AR Foundation package and either the Google ARCore or Apple ARKit package to the project (**do not use the AR bundle**).
 		- Restart the editor
 		- Change player settings like in the [lab 1 instructions].
-		- Enable **ARCore** or **ARKit** support in **X Plug-in Management** (in the project settings tab)
+		- Enable **ARCore** or **ARKit** support in **XR Plug-in Management** (in the project settings tab)
 
 2. Go to Window > Package Management > Package Manager, click the **+** button in the top left corner, and select _"Install package from Git URL"_
 	- Use this URL: 
