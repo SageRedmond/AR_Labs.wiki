@@ -45,7 +45,7 @@ Once this lab is done, I highly recommend going through the developer docs and t
 2. Go to Window > Package Management > Package Manager, click the **+** button in the top left corner, and select _"Install package from Git URL"_
 	- Use this URL: 
   ```
-  https://github.com/immersal/imdk-unity.git
+  https://github.com/immersal/imdk-unity.git#2.1.1
   ```
 
   <img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs /WikiImages/Images/Lab%204%20Images/Screenshot%202025-02-20%20at%2015.36.41.png" width="70%">
