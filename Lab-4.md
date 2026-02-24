@@ -62,7 +62,9 @@ Once this lab is done, I highly recommend going through the developer docs and t
 	<img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs /WikiImages/Images/Lab%204%20Images/Screenshot%202025-02-20%20at%2015.41.20.png" width="70%">
 
 5. Back in the editor, open the **"SimpleSample"** in **Assets/Samples/Immersal SDK Core/2.2.1/Core Samples/Scenes/**
-	- If a windows pops-up, do import TMP Essentials, but don't get the extras. Close that pop-up when your done.
+   - A window should pop up propting you to install TMP Essentials. Do install them, but don't get the extras. Close that pop-up when your done.
+   - If the window doesn't appear, go to the top bar of the editor window, then click **Window > TextMeshPro > Import TMP Essential Resources**. On the bottom corner of the window that pops up, click **Import**.
+
 6. Go to the [lab github repo](https://github.com/SageRedmond/AR_Labs). You should see a folder called **Lab4_MapData**. Download the contents of the folder locally
 7. Back in Unity, create a folder called "MapFiles" within the assets folder . Drag in the "**116950-RoboticsLab-metadata.json**", the "**116950-RoboticsLab-sparse.ply**" and the "**116950-RoboticsLab.bytes**" files provided.
 8. Find the **XR Space** object in the Hierarchy. Attached to it there should be a **XR Map** object. Click on it.
