@@ -17,7 +17,7 @@ Before you start the lab, I wanted to add a few quick things:
 	- Delete the main camera from the view hierarchy
 	- Add an **ARSession** and an **XR origin** to the scene hierarchy
 	- Build and Run the project to confirm everything is working (i.e. the camera turns on)
-2. **This step is only if you are using iOS. Otherwise go to step 3**: As an extra step to the above, under **XR Plug-in Management**, click on **Apple ARKit**. Check the box next to **Face Tracking**
+2. **This step is only if you are using iOS. Otherwise go to step 3**: As an extra step to the above, under **XR Plug-in Management** in project settings, click on **Apple ARKit**. Check the box next to **Face Tracking**
 3. On [the github page](https://github.com/SageRedmond/AR_Labs), there is a folder called **Lab5_Images**. Click into it and download the contents locally
 4. In Unity, create a new folder called **Textures**. Drag and drop in the images you just downloaded
 
