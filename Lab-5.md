@@ -44,7 +44,7 @@ Before you start the lab, I wanted to add a few quick things:
 12. Finally, go to the **main camera object** that is under the **XR origin > Camera Offset**. One of it's components is called **AR Camera Manager**. Change the **Facing Direction** property from **World** to **User**. Also change the **Light Estimation** property to **Main Light Direction**.
 13. Build and Run your app
 
-### Part 2 - Dynamically Change Face Filter
+### Optional Part 2 - Dynamically Change Face Filter
 In this part, you are going to make multiple faces that you can swap between. We are also going to add a bit of UI.
 
 #### Part 2.5 - Making the UI 
