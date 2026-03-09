@@ -33,7 +33,8 @@ Then we'll setup a scene to attach game objects to any of the tracked body parts
     - <img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab6_Images/Screenshot%202026-01-28%20at%2010.52.25.png" width="70%">
 2. Create a new Unity project for Lab 6. Unlike last time, don't import any of the AR packages.
 3. Go to Player Settings:
-    - Change player settings like in step 16 of the [lab 1 instructions].
+    - Change player settings like in steps 6 and 7, then 12 - 15 of the [lab 1 instructions].
+    - Reminder we are not intslalling AR foundation for this lab
 4. From the top bar go to Window > Package Management > Package Manager, click the **+** button in the top left corner, and select _"Install package from tarball"_
     - Select **com.github.homuler.mediapipe-0.16.3.tgz** from wherever you saved it.
 	- If it pops up a warning about a missing signature, just click close.
@@ -127,7 +128,7 @@ namespace Mediapipe.Unity.Tutorial
         [SerializeField] private GameObject sword;
         [SerializeField] private GameObject shield;
 
-        // Assign Packages/com.github.homuler.mediapipe/PackageResources/MediaPipe/pose_landmarker_lite.bytes to this 
+        // Assign Packages/com.github.homuler.mediapipe/PackageResources/MediaPipe/pose_landmarker_lite.bytes to this in the inspector
         [SerializeField] private TextAsset modelAsset;
 
         private WebCamDevice webCamDevice;
@@ -289,6 +290,6 @@ namespace Mediapipe.Unity.Tutorial
     - <img src="https://raw.githubusercontent.com/SageRedmond/AR_Labs/WikiImages/Images/Lab6_Images/Pasted%20image%2020250310103929.png" width="70%">
 15. Finally, go to **Packages > MediaPipe Unity Plugin > PackageResources > MediaPipe**
     
-    - Find **pose_landmarker_lite.bytes**
+    - Find **pose_landmarker_lite.bytes** (be careful to get the right file. There are several that start with "pose_landmark". Make sure that the file name ends with **"lite"**)
     - Drag this into the Model Asset part of **BodyLandmarksRunner**
 16. Build and run the new scene (don't forget to switch it in the build settings)
